@@ -1,0 +1,55 @@
+{
+  "auth": [
+    {
+      "id": "alex_trader",
+      "username": "alex_trader",
+      "email": "alex@example.com",
+      "passwordHash": "$2a$10$N9qo8uLOickgx2ZMRZoMy.MrYV5NZYEC8y9XG5nNOli4V2QY7X/YK",
+      "token": "eyJhbGci...alex_trader"
+    }
+  ],
+  "profile": {
+    "id": "alex_trader",
+    "username": "alex_trader",
+    "email": "alex@example.com",
+    "role": ["dealer"],
+    "profile": {
+      "firstName": "Alex",
+      "lastName": "Johnson",
+      "avatar": "https://i.pravatar.cc/150?u=alex_trader",
+      "bio": "Professional car dealer",
+      "location": "New York, USA",
+      "joinedAt": "2021-11-03"
+    },
+    "settings": {
+      "theme": "dark",
+      "notifications": false,
+      "language": "en"
+    },
+    "aiAgents": [
+      {
+        "id": "agent-2",
+        "name": "AutoSales AI",
+        "type": "support",
+        "isActive": true,
+        "createdAt": "2023-08-17"
+      },
+      {
+        "id": "agent-3",
+        "name": "Lead Generator",
+        "type": "marketing",
+        "isActive": false,
+        "createdAt": "2023-09-22"
+      }
+    ],
+    "chats": [
+      {
+        "id": "chat-1",
+        "agentId": "agent-1",
+        "lastMessage": "How can I assist you today?",
+        "unreadCount": 3,
+        "updatedAt": "2023-11-20T14:30:00Z"
+      }
+    ]
+  }
+}

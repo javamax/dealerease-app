@@ -1,0 +1,17 @@
+{
+  "printWidth": 120,
+  "arrowParens": "always",
+  "singleQuote": true,
+  "semi": true,
+  "useTabs": false,
+  "tabWidth": 2,
+  "bracketSpacing": true,
+  "jsxBracketSameLine": false,
+  "jsxSingleQuote": true,
+  "trailingComma": "all",
+  "quoteProps": "preserve",
+  "importOrderSeparation": false,
+  "htmlWhitespaceSensitivity": "ignore",
+  "importOrderSortSpecifiers": true,
+  "plugins": ["prettier-plugin-tailwindcss"]
+}
