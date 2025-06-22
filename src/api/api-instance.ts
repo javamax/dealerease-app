@@ -35,7 +35,7 @@ client.interceptors.response.use(
   (response: AxiosResponse) => response,
   (error: AxiosError) => {
     if (axios.isAxiosError(error)) {
-      if (process.env.NODE_ENV === 'development') {
+      if (import.meta.env.DEV) {
         console.error('Axios Error:', error);
       }
 
