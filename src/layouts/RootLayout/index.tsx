@@ -1,10 +1,10 @@
 export const RootLayout = ({ children }: React.PropsWithChildren) => {
   return (
     <div>
-      <header></header>
+      <header>header</header>
       <div>
         <main>{children}</main>
-        <footer></footer>
+        <footer>footer</footer>
       </div>
     </div>
   );
