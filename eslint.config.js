@@ -63,9 +63,6 @@ export default tseslint.config(
       // Основные правила JavaScript
       'prefer-const': 'error', // Запрет на использование let вместо const
 
-      // Ограничить количество строк в файле
-      'max-lines': ['error', { max: 300, skipComments: true }],
-
       // Ограничить количество параметров функции
       'max-params': ['error', 3],
 
@@ -77,9 +74,6 @@ export default tseslint.config(
 
       // Ограничить вложенность колбэков
       'max-nested-callbacks': ['error', 3],
-
-      // Минимальная длина идентификаторов
-      'id-length': ['error', { min: 2, exceptions: ['_', 'i', 'j', 'x', 'y'] }],
 
       // Максимальная длина строки
       'max-len': [

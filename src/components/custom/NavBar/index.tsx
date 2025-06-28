@@ -11,7 +11,7 @@ import { Link } from 'react-router-dom';
 
 export const NavBar = () => {
   return (
-    <NavigationMenu viewport={false}>
+    <NavigationMenu viewport={false} className='z-10'>
       <NavigationMenuList>
         <NavigationMenuItem>
           <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>

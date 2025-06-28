@@ -1,2 +1,3 @@
 import { NavBar } from './NavBar';
-export { NavBar };
+import { NeuralNetworkBackground } from './NerualNetworlBg';
+export { NavBar, NeuralNetworkBackground };
