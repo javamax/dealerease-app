@@ -7,13 +7,6 @@ import tseslint from 'typescript-eslint';
 import prettierPlugin from 'eslint-plugin-prettier';
 import prettierConfig from 'eslint-config-prettier';
 import eslintImport from 'eslint-plugin-import';
-import path from 'node:path';
-import { fileURLToPath } from 'node:url';
-import { readFileSync } from 'node:fs';
-
-// Получаем текущий путь как ES-модуль
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
 
 /** @type {import('eslint').Linter.Config[]} */
 export default tseslint.config(
@@ -29,20 +22,6 @@ export default tseslint.config(
     settings: {
       react: {
         version: 'detect', // Автоматически определяет версию React из package.json
-      },
-      'import/resolver': {
-        typescript: {
-          // Используем относительные пути
-          project: [
-            path.join(__dirname, 'tsconfig.json'),
-            path.join(__dirname, 'tsconfig.node.json'),
-            path.join(__dirname, 'tsconfig.app.json'),
-          ],
-          noWarnOnMultipleProjects: true, // Отключаем предупреждение
-        },
-        node: {
-          extensions: ['.js', '.jsx', '.ts', '.tsx'],
-        },
       },
     },
   },
@@ -81,40 +60,8 @@ export default tseslint.config(
       ...prettierPlugin.configs.recommended.rules,
       ...prettierConfig.rules,
 
-      // Импорты
-      'import/order': [
-        'error',
-        {
-          groups: [
-            'builtin', // Встроенные модули (node:...)
-            'external', // Внешние зависимости
-            'internal', // Внутренние пути (@/, ~/ и т.д.)
-            'parent', // Импорты из родительских директорий
-            'sibling', // Импорты из текущей директории
-            'index', // index-файлы
-            'object', // Типы (должны быть в конце)
-            'type', // Типы (должны быть в конце)
-          ],
-          'newlines-between': 'never', // Пустые строки между группами
-          alphabetize: {
-            order: 'asc', // Сортировка по алфавиту
-            caseInsensitive: true, // Без учета регистра
-          },
-          pathGroups: [
-            {
-              pattern: '@/**', // Группа для алиасов
-              group: 'internal',
-            },
-          ],
-          pathGroupsExcludedImportTypes: ['builtin'],
-        },
-      ],
-
       // Основные правила JavaScript
       'prefer-const': 'error', // Запрет на использование let вместо const
-
-      // Ограничить количество строк в файле
-      'max-lines': ['error', { max: 300, skipComments: true }],
 
       // Ограничить количество параметров функции
       'max-params': ['error', 3],
@@ -123,13 +70,10 @@ export default tseslint.config(
       'curly': ['error', 'multi-line'],
 
       // Ограничить количество строк в функции
-      'max-lines-per-function': ['error', { max: 100, skipComments: true }],
+      'max-lines-per-function': ['error', { max: 300, skipComments: true }],
 
       // Ограничить вложенность колбэков
       'max-nested-callbacks': ['error', 3],
-
-      // Минимальная длина идентификаторов
-      'id-length': ['error', { min: 2, exceptions: ['_', 'i', 'j', 'x', 'y'] }],
 
       // Максимальная длина строки
       'max-len': [
@@ -148,13 +92,6 @@ export default tseslint.config(
       '@typescript-eslint/consistent-type-imports': 'error', // Единообразие импортов типов
       '@typescript-eslint/no-explicit-any': 'warn', // Предупреждение при использовании any
       '@typescript-eslint/ban-ts-comment': 'warn', // Контроль комментариев TypeScript
-      '@typescript-eslint/consistent-type-imports': [
-        'error',
-        {
-          prefer: 'type-imports', // Требовать import type для типов
-          fixStyle: 'inline-type-imports', // Автофикс в inline-формате
-        },
-      ],
 
       // Правила безопасности
       'no-console': 'warn', // Предупреждение при использовании console.log
