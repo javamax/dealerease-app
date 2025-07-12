@@ -20,7 +20,7 @@ export const NavBar = () => {
         </NavigationMenuItem>
         <NavigationMenuItem>
           <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
-            <Link to='/'> AI Agent</Link>
+            <Link to='/testUser/dealerai/chat'> AI Agent</Link>
           </NavigationMenuLink>
         </NavigationMenuItem>
         <NavigationMenuItem>
@@ -29,19 +29,19 @@ export const NavBar = () => {
             <ul className='grid w-[300px] gap-4'>
               <li>
                 <NavigationMenuLink asChild>
-                  <Link to='#'>
+                  <Link to='/videos/productDemos'>
                     <div className='font-medium'>Product Demos</div>
                     <div className='text-muted-foreground'>See our AI tools in action for dealerships</div>
                   </Link>
                 </NavigationMenuLink>
                 <NavigationMenuLink asChild>
-                  <Link to='#'>
+                  <Link to='/videos/customerStories'>
                     <div className='font-medium'>Customer Stories</div>
                     <div className='text-muted-foreground'>How dealers 2X sales with our platform</div>
                   </Link>
                 </NavigationMenuLink>
                 <NavigationMenuLink asChild>
-                  <Link to='#'>
+                  <Link to='/videos/guides'>
                     <div className='font-medium'>How-To Guides</div>
                     <div className='text-muted-foreground'>Master DealerEase in 5 minutes</div>
                   </Link>
@@ -56,16 +56,16 @@ export const NavBar = () => {
             <ul className='grid w-[200px] gap-4'>
               <li>
                 <NavigationMenuLink asChild>
-                  <Link to='#'>Bronze</Link>
+                  <Link to='/features/bronze'>Bronze</Link>
                 </NavigationMenuLink>
                 <NavigationMenuLink asChild>
-                  <Link to='#'>Silver</Link>
+                  <Link to='/features/silver'>Silver</Link>
                 </NavigationMenuLink>
                 <NavigationMenuLink asChild>
-                  <Link to='#'>Gold</Link>
+                  <Link to='/features/gold'>Gold</Link>
                 </NavigationMenuLink>
                 <NavigationMenuLink asChild>
-                  <Link to='#'>Platinum</Link>
+                  <Link to='/features/platinum'>Platinum</Link>
                 </NavigationMenuLink>
               </li>
             </ul>
@@ -73,22 +73,22 @@ export const NavBar = () => {
         </NavigationMenuItem>
         <NavigationMenuItem>
           <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
-            <Link to='/'>About</Link>
+            <Link to='/about'>About</Link>
           </NavigationMenuLink>
         </NavigationMenuItem>
         <NavigationMenuItem>
           <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
-            <Link to='/'>Contact</Link>
+            <Link to='/contact'>Contact</Link>
           </NavigationMenuLink>
         </NavigationMenuItem>
         <NavigationMenuItem>
           <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
-            <Link to='/'>FAQ</Link>
+            <Link to='/faq'>FAQ</Link>
           </NavigationMenuLink>
         </NavigationMenuItem>
         <NavigationMenuItem>
           <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
-            <Link to='/'>Log in</Link>
+            <Link to='/login'>Log in</Link>
           </NavigationMenuLink>
         </NavigationMenuItem>
       </NavigationMenuList>

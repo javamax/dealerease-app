@@ -49,34 +49,34 @@ export const RootLayout = ({ children }: React.PropsWithChildren) => {
                 <h3 className='mb-4 text-sm font-semibold tracking-wider text-white uppercase'>Navigation</h3>
                 <ul className='space-y-3'>
                   <li>
-                    <a href='#' className='flex items-center text-gray-200/70 hover:text-white'>
+                    <Link to='/' className='flex items-center text-gray-200/70 hover:text-white'>
                       Home
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href='#' className='flex items-center text-gray-200/70 hover:text-white'>
+                    <Link to='/testUser/dealerai/chat' className='flex items-center text-gray-200/70 hover:text-white'>
                       AI Agent
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href='#' className='flex items-center text-gray-200/70 hover:text-white'>
+                    <Link to='/about' className='flex items-center text-gray-200/70 hover:text-white'>
                       About
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href='#' className='flex items-center text-gray-200/70 hover:text-white'>
+                    <Link to='/contact' className='flex items-center text-gray-200/70 hover:text-white'>
                       Contact
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href='#' className='flex items-center text-gray-200/70 hover:text-white'>
+                    <Link to='/faq' className='flex items-center text-gray-200/70 hover:text-white'>
                       FAQ
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href='#' className='flex items-center text-gray-200/70 hover:text-white'>
+                    <Link to='/login' className='flex items-center text-gray-200/70 hover:text-white'>
                       Log in
-                    </a>
+                    </Link>
                   </li>
                 </ul>
               </div>
@@ -85,19 +85,19 @@ export const RootLayout = ({ children }: React.PropsWithChildren) => {
                 <h3 className='mb-4 text-sm font-semibold tracking-wider text-white uppercase'>Videos</h3>
                 <ul className='space-y-3'>
                   <li>
-                    <a href='#' className='flex items-center text-gray-200/70 hover:text-white'>
+                    <Link to='#' className='flex items-center text-gray-200/70 hover:text-white'>
                       Product Demos
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href='#' className='flex items-center text-gray-200/70 hover:text-white'>
+                    <Link to='#' className='flex items-center text-gray-200/70 hover:text-white'>
                       Customer Stories
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href='#' className='flex items-center text-gray-200/70 hover:text-white'>
+                    <Link to='#' className='flex items-center text-gray-200/70 hover:text-white'>
                       How-To Guides
-                    </a>
+                    </Link>
                   </li>
                 </ul>
               </div>
@@ -106,24 +106,24 @@ export const RootLayout = ({ children }: React.PropsWithChildren) => {
                 <h3 className='mb-4 text-sm font-semibold tracking-wider text-white uppercase'>Features</h3>
                 <ul className='space-y-3'>
                   <li>
-                    <a href='#' className='flex items-center text-gray-200/70 hover:text-white'>
+                    <Link to='#' className='flex items-center text-gray-200/70 hover:text-white'>
                       Bronze
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href='#' className='flex items-center text-gray-200/70 hover:text-white'>
+                    <Link to='#' className='flex items-center text-gray-200/70 hover:text-white'>
                       Silver
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href='#' className='flex items-center text-gray-200/70 hover:text-white'>
+                    <Link to='#' className='flex items-center text-gray-200/70 hover:text-white'>
                       Gold
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href='#' className='flex items-center text-gray-200/70 hover:text-white'>
+                    <Link to='#' className='flex items-center text-gray-200/70 hover:text-white'>
                       Platinum
-                    </a>
+                    </Link>
                   </li>
                 </ul>
               </div>
@@ -131,31 +131,31 @@ export const RootLayout = ({ children }: React.PropsWithChildren) => {
               <div>
                 <h3 className='mb-4 text-sm font-semibold tracking-wider text-white uppercase'>Connect</h3>
                 <div className='mb-4 flex space-x-4'>
-                  <a href='#' className='text-gray-200/70 hover:text-white'>
+                  <Link to='#' className='text-gray-200/70 hover:text-white'>
                     <TwitterIcon className='h-6 w-6' />
-                  </a>
-                  <a href='#' className='text-gray-200/70 hover:text-white'>
+                  </Link>
+                  <Link to='#' className='text-gray-200/70 hover:text-white'>
                     <InstagramIcon className='h-6 w-6' />
-                  </a>
-                  <a href='#' className='text-gray-200/70 hover:text-white'>
+                  </Link>
+                  <Link to='#' className='text-gray-200/70 hover:text-white'>
                     <LinkedinIcon className='h-6 w-6' />
-                  </a>
+                  </Link>
                 </div>
                 <ul className='space-y-3'>
                   <li>
-                    <a href='#' className='flex items-center text-gray-200/70 hover:text-white'>
+                    <Link to='#' className='flex items-center text-gray-200/70 hover:text-white'>
                       Terms of service
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href='#' className='flex items-center text-gray-200/70 hover:text-white'>
+                    <Link to='#' className='flex items-center text-gray-200/70 hover:text-white'>
                       Privacy policy
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href='#' className='flex items-center text-gray-200/70 hover:text-white'>
+                    <Link to='#' className='flex items-center text-gray-200/70 hover:text-white'>
                       License
-                    </a>
+                    </Link>
                   </li>
                 </ul>
               </div>

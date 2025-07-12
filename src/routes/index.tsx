@@ -14,7 +14,7 @@ export const DealerEaseRoutes = () => {
       element: <Home />,
     },
     {
-      path: '/features',
+      path: '/features/:id',
       element: <Features />,
     },
     {
@@ -26,7 +26,7 @@ export const DealerEaseRoutes = () => {
       element: <Contact />,
     },
     {
-      path: '/videos',
+      path: '/videos/:id',
       element: <Videos />,
     },
     {
